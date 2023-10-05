@@ -9,6 +9,16 @@ er is ook een style.css die gelinked staat aan elk html bestand
 
 hier is een stuk code van basic 1 waar ik de body (parent) een bepaalde styling heb gegeven die ervoor zorgt dat hij er hetzelfde uitziet als het plaatje
 
+In de body heb ik de volgende highlights:
+ - grid-template-columns: 1fr 1fr 1fr 1fr; Maakt 4 collumns die allemaal gelijk zijn, 100 /4 = 25% breed per collumn
+
+ - grid-template-rows: [row1-start] 25% [row1-end] 60% [third-line] auto [last-line]; Hier heb ik 3 rows gemaakt waarbij elke rij word 
+   aangegeven hoe hoog elke row word. De auto betekent dat hij de rest overneemd van wat er van de page over is
+
+ - In grid areas word aangegeven waar elke child element moet komen. aantal childs van links naar rechts en boven naar onder hangt af 
+   van hoeveel rows en collumns er zijn 
+
+
 ``` css
     * {
         box-sizing: border-box;
@@ -52,6 +62,4 @@ hier is een stuk code van basic 1 waar ik de body (parent) een bepaalde styling 
         grid-area: footer;
       }
 ```
-Als hij klaar is stoppen we ze in de styling element van basic-layout1.html.\
-dit doen we dus bij ze allemaal.
 
