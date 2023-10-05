@@ -12,8 +12,7 @@ Hier zie je dat deze 3 rijen en 4 kolommen heeft
 <details>
 <summary>basic schets 1</summary>
 <summary>basic schets 1</summary>
-![Schermafbeelding 2023-10-05 105240](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/2875e79d-4ed9-4a72-af2e-a44a1f739cac)
-
+![basic1](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/60675011-1f03-42dd-bd32-ea89bb9216c2)
 </details>
 
 <details>
