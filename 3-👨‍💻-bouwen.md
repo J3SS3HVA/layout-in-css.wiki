@@ -2,6 +2,7 @@
 
 bij het bouwen hebben wij al een stukje code voor elk plaatje gekregen (zie analyse) 
 er is ook een style.css die gelinked staat aan elk html bestand
+
 ![Schermafbeelding 2023-10-05 102959](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/d0ed4d8e-d0a1-4834-ac84-2be8b072b193)
 
 ## code
