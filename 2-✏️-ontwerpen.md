@@ -12,14 +12,14 @@ Hier zie je dat deze 3 rijen en 4 kolommen heeft
 <details>
 <summary>basic schets 1</summary>
 <summary>basic schets 1</summary>
-![f365068e-40f4-4986-9ac4-c83c00ea7412](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/13e0d6b1-d653-4989-8f72-0ce8c0825316)
+![Schermafbeelding 2023-10-05 105240](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/2875e79d-4ed9-4a72-af2e-a44a1f739cac)
+
 </details>
 
 <details>
 <summary>basic schets 2</summary>
 <summary>basic schets 2</summary>
 ![basic2](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/d7eb6d3c-8f71-4cca-9fea-249a375a3f02)
-
 </details>
 
 <details>
@@ -28,3 +28,59 @@ Hier zie je dat deze 3 rijen en 4 kolommen heeft
 ![basic3](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/7912f220-1766-41c1-90cc-4f5b197b215b)
 
 </details>
+
+<details>
+<summary>basic schets 4</summary>
+<summary>basic schets 4</summary>
+![basic4](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/2bf0fe60-03fd-4d1f-80a2-fd3c95eb5ada)
+
+</details>
+
+<details>
+<summary>basic schets 5</summary>
+<summary>basic schets 5</summary>
+![basic5](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/b6fb3254-e1dd-462c-b5ed-0a530a8d3c9b)
+</details>
+
+<details>
+<summary>basic schets 6</summary>
+<summary>basic schets 6</summary>
+![basic6](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/a5f4e1ed-e164-4c64-9454-dc81cfd1374f)
+</details>
+
+<details>
+<summary>basic schets 7</summary>
+<summary>basic schets 7</summary>
+![basic7](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/cbd16523-bfac-451e-998a-f17e6c960457)
+</details>
+
+<details>
+<summary>basic schets 8</summary>
+<summary>basic schets 8</summary>
+![basic8](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/8f56e991-fb0e-4bcd-ab26-0e40d28dfa56)
+</details>
+
+<details>
+<summary>basic schets 9</summary>
+<summary>basic schets 9</summary>
+![basic9](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/f69fadf0-7963-4406-b8fa-84664389b1e0)
+</details>
+
+<details>
+<summary>advanced 1</summary>
+<summary>advanced 1</summary>
+![advanced1](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/cd0ae3e6-3cfd-4a06-b154-6bfc000e0bc5)
+</details>
+
+<details>
+<summary>advanced 3</summary>
+<summary>advanced 3</summary>
+![advanced 3](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/95287c44-7917-40c0-a958-2203cd33c820)
+</details>
+
+<details>
+<summary>advanced 6</summary>
+<summary>advanced 6</summary>
+![advanced 6](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/3d3e7f7a-3109-4a5e-a002-a1c8e363288b)
+</details>
+
