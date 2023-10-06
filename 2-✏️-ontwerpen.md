@@ -11,7 +11,7 @@ Hier zie je dat deze 3 rijen en 4 kolommen heeft
 
 <details>
 <summary>basic schets 1</summary>
-<summary>basic schets 1</summary>
+<summary>in deze schets zie je dat ik 2 collumns heb en 3 rijen</summary>
 ![basic1](https://github.com/J3SS3HVA/layout-in-css/assets/144009667/60675011-1f03-42dd-bd32-ea89bb9216c2)
 </details>
 
